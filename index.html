@@ -17,7 +17,7 @@ function shuffle(){order=[];for(var i=0;i<imgs.length;i++){order.push(i);}
 var front=document.getElementById('a'),back=document.getElementById('b');
 function show(){
  if(pos>=order.length){shuffle();}
- var src='img/'+imgs[order[pos++]];
+ var src=''+imgs[order[pos++]];
  var im=new Image();
  im.onload=function(){
   back.style.backgroundImage='url('+src+')';
